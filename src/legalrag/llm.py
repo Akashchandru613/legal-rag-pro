@@ -50,6 +50,8 @@ def _groq_chat(messages: list[dict], *, temperature: float, max_tokens: int, jso
         json=payload,
         timeout=60,
     )
+    if resp.status_code >= 400:
+        log.warning("Groq %s: %s", resp.status_code, resp.text[:500])
     resp.raise_for_status()
     data = resp.json()
     return LLMResponse(
