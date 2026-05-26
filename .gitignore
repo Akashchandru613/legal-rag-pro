@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+
+# Local data (corpus + built indices). Eval queries/judgments ARE committed.
+data/corpus/
+data/indices/
+data/eval/candidates/
+data/eval/results/
+data/logs/
+
+# Model caches
+.cache/

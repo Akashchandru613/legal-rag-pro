@@ -1,0 +1,13 @@
+{"query_id": "q001", "chunk_id": "hf-scotus-108_67_5d608fc2dd", "suggested_grade": 0, "reason": "The passage does not address standing requirements for an Article III case or controversy."}
+{"query_id": "q001", "chunk_id": "hf-scotus-358_71_7cee2f22e6", "suggested_grade": 1, "reason": "The passage touches on Article III jurisdiction but does not directly address standing requirements."}
+{"query_id": "q002", "chunk_id": "hf-scotus-315_35_356de4c63d", "suggested_grade": 2, "reason": "The passage outlines the Commerce Clause and when states can regulate commerce."}
+{"query_id": "q002", "chunk_id": "hf-scotus-4_6_412ccdb6fb", "suggested_grade": 2, "reason": "The passage directly addresses Congress' power under the Commerce Clause."}
+{"query_id": "q003", "chunk_id": "hf-scotus-372_26_c70b8bbb10", "suggested_grade": 2, "reason": "The passage directly discusses probable cause requirements for a search warrant."}
+{"query_id": "q003", "chunk_id": "hf-scotus-372_41_34383493a3", "suggested_grade": 2, "reason": "The passage directly discusses probable cause requirements for searching vehicles."}
+{"query_id": "q003", "chunk_id": "hf-scotus-424_12_eb07ac974d", "suggested_grade": 2, "reason": "The passage directly discusses the requirements for a search warrant and the reasonableness of searches."}
+{"query_id": "q003", "chunk_id": "hf-scotus-424_11_8209e0061d", "suggested_grade": 1, "reason": "The passage discusses search warrants but does not explicitly state probable cause requirements."}
+{"query_id": "q003", "chunk_id": "hf-scotus-424_21_5ffaf1104f", "suggested_grade": 2, "reason": "The passage discusses exceptions to the warrant requirement and probable cause."}
+{"query_id": "q003", "chunk_id": "hf-scotus-160_5_87d3ed0c63", "suggested_grade": 1, "reason": "The passage touches on search and arrest but does not directly address probable cause requirements for a search warrant."}
+{"query_id": "q003", "chunk_id": "hf-scotus-424_35_032be7ba8d", "suggested_grade": 2, "reason": "The passage discusses the importance of obtaining a search warrant and the criteria for doing so."}
+{"query_id": "q004", "chunk_id": "hf-scotus-256_36_8c58a9eb7d", "suggested_grade": 1, "reason": "The passage touches on the Fifth Amendment protection against self-incrimination but does not directly address its application during police interrogation."}
+{"query_id": "q004", "chunk_id": "hf-scotus-267_28_a8dd1eb097", "suggested_grade": 2, "reason": "The passage directly discusses Fifth Amendment protection against self-incrimination during police interrogation."}

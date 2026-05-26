@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: legalrag
+Version: 0.1.0
+Summary: Production-grade legal retrieval-augmented generation: hybrid retrieval, reranking, eval-driven.
+Requires-Python: >=3.9
