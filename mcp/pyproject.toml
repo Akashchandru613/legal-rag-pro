@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caselaw-mcp"
+version = "0.1.0"
+description = "Model Context Protocol server exposing legal-rag-pro retrieval to Claude / Cursor / any MCP client."
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.2.0",   # Anthropic's official Python MCP SDK
+    "legalrag",          # the parent retrieval package (installed editable from ../)
+]
+
+[project.scripts]
+caselaw-mcp = "caselaw_mcp.server:run"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["caselaw_mcp*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
